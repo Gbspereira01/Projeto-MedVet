@@ -9,6 +9,16 @@
 }
 
 @media screen and (max-width: 652px){
+
+    body, html{
+        overflow-x: hidden;
+    }
+
+    section {
+        max-width: 100vw;
+        overflow-x: hidden;
+    }
+
         /*! RESPONSIVO DA HERO */
         .hero-site .txt-hero h1{
         font-size: 2em;
@@ -29,24 +39,78 @@
 
 /* !Responsividade do serviços */
 
-    .procedimento .itens-container{
-        flex-direction: column;
-        padding: 0 20px;
-        gap: 30px;
+   .hero-site-servicos {
+        background-size: cover;
+        background-position: center top;
+        height: 80vh; /* reduz um pouco no mobile */
+        padding-top: 100px;
     }
 
-    .procedimento .itens-container .img-itens img{
-        width: 100%;
+    .hero-site-servicos .txt-hero-serv h1 {
+        font-size: 2.5em;
+        line-height: 1.2em;
+        text-align: center;
+        padding: 0 10px;
     }
 
-    .procedimento .itens-container .txt-procedimentos p{
-        margin-bottom: 20px;
+    /* Evita corte nas imagens dos heros */
+    .hero-site,
+    .hero-site-servicos {
+        background-attachment: scroll;
     }
 
-    .procedimento .itens-container .txt-procedimentos h3{
+    /* Centraliza o conteúdo de texto */
+    .hero-site-servicos .interface {
+        justify-content: center;
         text-align: center;
     }
 
+    .procedimento {
+    padding: 60px 20px; /* adiciona espaço interno nas laterais */
+}
+
+.procedimento .itens-container {
+    flex-direction: column; /* empilha imagem e texto */
+    align-items: center;
+    gap: 30px;
+    padding: 0; /* remove excesso */
+}
+
+.procedimento .img-itens img {
+    width: 100%;
+    max-width: 400px; /* impede que a imagem fique gigante */
+    border-radius: 10px;
+    height: auto;
+}
+
+.procedimento .txt-procedimentos {
+    width: 100%;
+    text-align: left;
+}
+
+.procedimento .txt-procedimentos h3 {
+        font-size: 1.6em;
+        line-height: 1.2em;
+        text-align: center;
+        word-break: keep-all;
+}
+
+.procedimento .txt-procedimentos p {
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.procedimento .txt-procedimentos ul {
+    list-style-position: inside;
+    padding-left: 10px;
+}
+
+.procedimento .txt-procedimentos li {
+    margin-bottom: 8px;
+    font-size: 15px;
+    line-height: 1.4em;
+}
 /* !RESPONSIVEL DO SOBRE */
     .sobre .itens-container{
         flex-direction: column;
