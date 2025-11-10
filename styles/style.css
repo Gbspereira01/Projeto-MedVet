@@ -253,7 +253,73 @@ section.hero-site{
     font-size: 20px;
 }
 
-/* !ESTILOS DAS VANTAGENS */
+/* ! ESTILOS DA PAGINA SERVIÇOS */
+
+section.hero-site-servicos{
+    height: 100vh;
+    background-image: url(../images/bg-servicos.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding-top: 120px;
+}
+
+.hero-site-servicos .interface{
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.hero-site-servicos .txt-hero-serv h1{
+    font-size: 4em;
+    line-height:  70px;
+    font-weight:  800;
+}
+
+section.procedimento{
+    padding: 80px 0;
+}
+
+.procedimento .itens-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10%;
+    margin-bottom: 60px;
+}
+
+.procedimento .itens-container .img-itens img{
+    max-width: 350px;
+    border: 3px solid #333;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+}
+
+
+.procedimento .itens-container .txt-procedimentos h3{
+    font-size: 3em;
+    line-height: 50px;
+    margin-bottom: 20px;
+}
+
+.procedimento .txt-procedimentos ul{
+    padding:  0;
+}
+
+.procedimento .txt-procedimentos li{
+    margin-bottom: 10px;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.procedimento .txt-procedimentos p{
+    font-size: 20px;
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+/* !ESTILOS DO SOBRE */
 
 section.sobre{
     padding: 80px 0;

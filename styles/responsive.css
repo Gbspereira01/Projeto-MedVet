@@ -27,6 +27,26 @@
         font-size: 18px;
     }
 
+/* !Responsividade do serviços */
+
+    .procedimento .itens-container{
+        flex-direction: column;
+        padding: 0 20px;
+        gap: 30px;
+    }
+
+    .procedimento .itens-container .img-itens img{
+        width: 100%;
+    }
+
+    .procedimento .itens-container .txt-procedimentos p{
+        margin-bottom: 20px;
+    }
+
+    .procedimento .itens-container .txt-procedimentos h3{
+        text-align: center;
+    }
+
 /* !RESPONSIVEL DO SOBRE */
     .sobre .itens-container{
         flex-direction: column;
