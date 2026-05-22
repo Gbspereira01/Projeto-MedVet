@@ -338,6 +338,10 @@ section.sobre{
     border: 3px solid #333;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
     border-radius: 8px;
+
+    /* carrosel de imagens */
+    transition: opacity 0.5s ease;
+    object-fit: cover;
 }
 
 .sobre .itens-container .txt-itens h3{
